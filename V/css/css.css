@@ -1,0 +1,155 @@
+@font-face {
+  font-family: 'download-estedad-font';
+  src: url('https://api.padhosha.ir/storage_public/files/fonts/download-estedad-font/lBuTBFAYjmtZf0O4kdZ23kbUG20vHCAgCp20bJTE.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'download-estedad-font';
+  src: url('https://api.padhosha.ir/storage_public/files/fonts/download-estedad-font/KU5lqp6bSDcpxGd9xEWkGirF6IaFpQF0Kt6FJJ1M.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'download-estedad-font';
+  src: url('https://api.padhosha.ir/storage_public/files/fonts/download-estedad-font/gzPh95fwVLuohSoG4uavqxUrSaApSsQ2vCOFMN96.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'download-estedad-font';
+  src: url('https://api.padhosha.ir/storage_public/files/fonts/download-estedad-font/kk0Up5h96YkJszlPh6IQB1sCOzwXd9qnBZAhI9ye.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'download-estedad-font';
+  src: url('https://api.padhosha.ir/storage_public/files/fonts/download-estedad-font/D5f582LbL3pUBuSW8VDvhW6SKQudPCCNv9PNCsPo.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'download-estedad-font';
+  src: url('https://api.padhosha.ir/storage_public/files/fonts/download-estedad-font/JnXPwpTruZzQPcUj2bKLabMCpTSKFBh6Pkp346ha.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'download-estedad-font';
+  src: url('https://api.padhosha.ir/storage_public/files/fonts/download-estedad-font/Zu0pcVhHa5PNCSRuRCGxzbXR7iBrXFvTjbtgfcwA.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'download-estedad-font';
+  src: url('https://api.padhosha.ir/storage_public/files/fonts/download-estedad-font/zoxeW4LqOIMpiLaRElBBAvGGIIbIckvuEANBCUJ1.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'download-estedad-font';
+  src: url('https://api.padhosha.ir/storage_public/files/fonts/download-estedad-font/cKIqVnPvuN1DIUgZEvS8xDanq4bQuJQQSz6fponX.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: 'download-estedad-font', sans-serif;
+}
+body{
+    text-align: center;
+    font-size: 20px;
+}
+
+
+img{
+    width: 50%;
+    border-radius: 20px;
+}
+
+
+.h11{
+    color: blue;
+    
+}
+
+
+hr{
+    height: 5px;
+    color: blue;
+    background-color: blue;
+    border: none;
+}
+
+
+.TOP{
+    background-color: blue;
+}
+
+
+h4{
+    text-align: center;
+}
+
+
+.img2{
+    
+}
+
+
+button:hover{
+     transition: all 0.5s ease-in-out;
+      transform: scale(1.1);
+    font-weight: bold;
+}
+button{
+  width: 270px;
+    border: 1px;
+    border-color: black;
+    border-radius: 16px;
+    background-color: green;
+    color: white;
+    height: 45px;
+}
+h2{
+    color: white;
+    
+}
+
+
+.h44{
+  position: relative;
+top: -15px;
+  color: white;
+}
+button{
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.0);
+}
+
+
+.h33{
+  color: red;
+}
+
+.h2{
+  color: white;
+  position: relative;
+  top: -10px ;
+}
